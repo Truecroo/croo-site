@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#111111" />
+    <meta name="description" content="Простой музыкальный блокнот: печатай джаз, блюз или соул." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Jazztype — музыкальный блокнот" />
+    <meta property="og:description" content="Печатай — и слушай, как текст превращается в джаз, блюз или соул." />
+    <meta name="color-scheme" content="dark" />
+    <title>Jazztype — музыкальный блокнот</title>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="stylesheet" href="./styles.css?v=4" />
+  </head>
+  <body data-mode="jazz">
+    <div class="notebook">
+      <header class="notebook-header">
+        <div class="brand">jazztype<span>.</span></div>
+        <button class="menu-button" id="settings-open" type="button" aria-label="Открыть настройки" aria-haspopup="dialog" aria-controls="settings-dialog" aria-expanded="false">☰</button>
+      </header>
+
+      <main class="writing-area">
+        <label class="visually-hidden" for="composer-input">Твой текст</label>
+        <textarea id="composer-input" disabled spellcheck="false" autocomplete="off" autocapitalize="off" placeholder="Начни писать…" maxlength="600"></textarea>
+        <div class="start-panel" id="start-screen">
+          <button id="start-button" type="button">Начать</button>
+        </div>
+      </main>
+    </div>
+
+    <dialog class="settings-drawer" id="settings-dialog" aria-label="Настройки Jazztype">
+      <div class="drawer-content">
+        <header class="drawer-header">
+          <span>Настройки</span>
+          <button id="settings-close" type="button" aria-label="Закрыть настройки">×</button>
+        </header>
+
+        <fieldset class="setting-group">
+          <legend>Жанр</legend>
+          <div class="option-list">
+            <button class="option-button active" data-mode="jazz" type="button" aria-pressed="true">Джаз</button>
+            <button class="option-button" data-mode="blues" type="button" aria-pressed="false">Блюз</button>
+            <button class="option-button" data-mode="soul" type="button" aria-pressed="false">Соул</button>
+          </div>
+        </fieldset>
+
+        <fieldset class="setting-group">
+          <legend>Инструмент</legend>
+          <div class="option-list">
+            <button class="option-button active" data-instrument="piano" type="button" aria-pressed="true">Пианино</button>
+            <button class="option-button" data-instrument="sax" type="button" aria-pressed="false">Саксофон</button>
+          </div>
+        </fieldset>
+
+        <div class="setting-group">
+          <span class="setting-label">Ритм</span>
+          <div class="option-list"><button class="option-button" id="swing-toggle" type="button" aria-pressed="false" aria-label="Включить ударные">Ударные</button></div>
+        </div>
+
+        <div class="setting-group drawer-actions">
+          <span class="setting-label">Запись</span>
+          <div class="option-list">
+            <button class="option-button" id="sound-toggle" type="button" disabled aria-label="Выключить звук" aria-pressed="true">Звук <span id="sound-label">вкл</span></button>
+            <button class="option-button" id="replay" type="button" disabled aria-label="Проиграть запись" aria-pressed="false"><span id="replay-icon" aria-hidden="true">▶</span><span id="replay-label">Проиграть</span></button>
+            <button class="option-button" id="clear" type="button">Новый текст</button>
+          </div>
+        </div>
+
+        <details class="credits">
+          <summary>Источники звуков</summary>
+          <p>Пианино — <a href="https://github.com/sfzinstruments/SalamanderGrandPiano" target="_blank" rel="noopener noreferrer">Alexander Holm</a>, CC BY 3.0.</p>
+          <p>Саксофон — <a href="https://shop.karoryfer.com/pages/free-weresax" target="_blank" rel="noopener noreferrer">Karoryfer Weresax</a>, CC0. Ударные — <a href="https://github.com/samblenny/web-midi-drumkit" target="_blank" rel="noopener noreferrer">Sonic Pi</a>, CC0.</p>
+          <p>Шрифт — <a href="https://github.com/google/fonts/tree/main/ofl/cormorantgaramond" target="_blank" rel="noopener noreferrer">Cormorant Garamond</a>, OFL.</p>
+        </details>
+      </div>
+    </dialog>
+
+    <script type="module" src="./script.js?v=8"></script>
+  </body>
+</html>

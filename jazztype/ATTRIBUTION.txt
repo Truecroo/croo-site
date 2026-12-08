@@ -1,0 +1,34 @@
+Jazztype: local static web art prototype.
+
+Piano samples: Salamander Grand Piano V3, recorded by Alexander Holm,
+licensed under Creative Commons Attribution 3.0 (CC BY 3.0).
+https://github.com/sfzinstruments/SalamanderGrandPiano
+https://creativecommons.org/licenses/by/3.0/
+MP3 source: Tone.js Salamander demo (https://tonejs.github.io/audio/salamander/).
+Intermediate pitches are produced by changing playback rate in the browser.
+
+Alto saxophone: Karoryfer Samples Weresax v1.003, chromatic recordings
+in two dynamic layers, licensed under CC0 1.0.
+https://shop.karoryfer.com/pages/free-weresax
+https://github.com/sfzinstruments/karoryfer.weresax
+https://creativecommons.org/publicdomain/zero/1.0/
+84 source WAV files (21 notes x soft/forte x two alternate takes) were
+shortened to 2.8 seconds, faded and converted to mono MP3. The playable
+lead range needs no pitch shift.
+No Miles Davis recording is used.
+Unused legacy FreePats Tenor Saxophone files remain in samples/sax for
+compatibility with previously cached site versions (CC0 1.0):
+https://freepats.zenvoid.org/Reed/saxophone.html
+
+Drum hits: soft bass drum, snare, and cymbal from Sonic Pi's bundled
+CC0 samples, obtained through samblenny/web-midi-drumkit. Converted from
+FLAC to mono MP3. The swing pattern is original to Jazztype.
+https://github.com/samblenny/web-midi-drumkit/blob/main/LICENSES/LICENSE_SAMPLES.md
+https://github.com/samblenny/web-midi-drumkit/blob/main/samples/README.md
+https://github.com/sonic-pi-net/sonic-pi/blob/dev/etc/samples/README.md
+
+Font: Cormorant Garamond, licensed under the SIL Open Font License.
+The full license is included at fonts/OFL.txt.
+https://github.com/google/fonts/tree/main/ofl/cormorantgaramond
+
+Cover and favicon: original illustrations made for Jazztype.

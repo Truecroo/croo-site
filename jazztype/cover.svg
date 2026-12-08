@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 340" role="img" aria-labelledby="title desc">
+  <title id="title">Печатная музыка</title>
+  <desc id="desc">Плоская иллюстрация: лист бумаги, клавиши рояля и несколько парящих нот.</desc>
+  <circle cx="278" cy="159" r="126" fill="#e7d3be"/>
+  <circle cx="399" cy="83" r="10" fill="#ac705b"/>
+  <circle cx="68" cy="222" r="7" fill="#ac705b"/>
+
+  <g transform="rotate(-8 212 167)">
+    <rect x="106" y="43" width="219" height="248" rx="4" fill="#c5b39d"/>
+  </g>
+  <g transform="rotate(5 225 167)">
+    <rect x="114" y="37" width="219" height="248" rx="4" fill="#fffaf0" stroke="#302d2a" stroke-width="2"/>
+    <path d="M148 79h43m-43 20h103m-103 20h75" fill="none" stroke="#c5b39d" stroke-linecap="round" stroke-width="5"/>
+    <path d="M149 152c22-19 34 15 53-2s33-6 46 2c11 7 22 6 36-5" fill="none" stroke="#ac705b" stroke-linecap="round" stroke-width="3"/>
+    <circle cx="153" cy="153" r="4" fill="#ac705b"/>
+    <circle cx="284" cy="148" r="4" fill="#ac705b"/>
+  </g>
+
+  <g fill="#302d2a">
+    <circle cx="382" cy="145" r="8"/>
+    <path d="M388 145v-43l22-5v11l-22 5" stroke="#302d2a" stroke-width="3" stroke-linejoin="round"/>
+    <circle cx="74" cy="135" r="7"/>
+    <path d="M80 135v-34l16-4v10l-16 4" stroke="#302d2a" stroke-width="3" stroke-linejoin="round"/>
+  </g>
+
+  <g transform="rotate(-4 239 250)">
+    <rect x="69" y="204" width="338" height="101" rx="7" fill="#302d2a"/>
+    <rect x="80" y="214" width="316" height="78" rx="2" fill="#f7f1e5"/>
+    <path d="M119 214v78m39-78v78m40-78v78m40-78v78m39-78v78m40-78v78m40-78v78" stroke="#302d2a" stroke-width="2"/>
+    <g fill="#302d2a">
+      <rect x="108" y="214" width="19" height="47" rx="0 0 2 2"/>
+      <rect x="147" y="214" width="19" height="47" rx="0 0 2 2"/>
+      <rect x="226" y="214" width="19" height="47" rx="0 0 2 2"/>
+      <rect x="266" y="214" width="19" height="47" rx="0 0 2 2"/>
+      <rect x="305" y="214" width="19" height="47" rx="0 0 2 2"/>
+    </g>
+  </g>
+</svg>
